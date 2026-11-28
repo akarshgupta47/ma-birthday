@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Mummy 💖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,800;1,9..144,400&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div id="hearts"></div>
+
+<!-- ENVELOPE -->
+<section id="gate">
+  <div class="env" id="env" tabindex="0" role="button" aria-label="Open the card">
+    <div class="flap"></div><div class="pocket"></div>
+    <div class="seal">💌</div>
+  </div>
+  <p class="hand big">For Mummy, from Rishu</p>
+  <p class="hint">tap the envelope</p>
+</section>
+
+<main id="card" hidden>
+  <!-- HERO -->
+  <header class="hero">
+    <p class="hand">Rishu has something to tell you...</p>
+    <h1><span>Happy</span><span>Birthday</span><span class="m">Mummy!</span></h1>
+    <div class="cake" id="cake" tabindex="0" role="button" aria-label="Blow out the candles">
+      <div class="flames"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="candles"><b></b><b></b><b></b><b></b><b></b></div>
+      <div class="tier t1"></div><div class="tier t2"></div><div class="tier t3"></div>
+    </div>
+    <p class="hint" id="cakehint">tap the cake, Mummy. make a wish first.</p>
+    <p class="scroll">scroll down, it is a long one ↓</p>
+  </header>
+
+  <!-- LETTER -->
+  <article class="letter">
+    <section class="ch">
+      <h2>Mummy,</h2>
+      <p>I have tried to write this so many times in my head, in the shower, on the way somewhere, late at night when everything is quiet. Every time I start, I realise one page will never be enough. So I decided to make it long. Really long. Because that is how much there is to say, and because you have never once been in a hurry when it came to me.</p>
+      <p>Today is your day. The one day where nobody gets to ask you for anything. No "Mummy, where is my...", no "Mummy, what is for dinner". Today you sit, you smile, and you read what your Rishu has to say. Okay? Good. Settle in.</p>
+    </section>
+
+    <figure class="pol r1"><img src="1.jpg" alt="Mummy and little Rishu" loading="lazy"><figcaption>where it all began. look at that smile. look at <em>you</em>.</figcaption></figure>
+
+    <section class="ch">
+      <h2>You were my first home</h2>
+      <p>Before I knew words, I knew you. Before I knew what the world was, I knew your face, your voice, the way your arms felt when everything was too loud or too big. You were the first person I ever looked for when I woke up, and the first person I ever ran to when I fell.</p>
+      <p>I was too small to understand how much you were doing. The sleepless nights. The meals you skipped so I could finish mine. The prayers you whispered when you thought nobody could hear. The way you made a tiny life feel like the safest place in the world. I get it now, a little more every year. And every year I am more amazed.</p>
+      <p>I was a small kid in a green sweater with a crooked smile, held by a person who thought I was the best thing she had ever made. I still think about that picture. I did not know it then, but I was already the luckiest kid alive.</p>
+    </section>
+
+    <section class="ch">
+      <h2>The little things nobody notices</h2>
+      <p>I want to say thank you for the things that never made it to any album. The tiffin packed before I even woke up. The hand on my forehead when I said I was fine but was not. The way you always know, without me saying a single word, when something is wrong. How do you do that, Mummy? It is basically magic. I have stopped trying to hide things from you because I know I will lose.</p>
+      <p>Thank you for the scoldings too. I did not say it then, and I pretended to be annoyed, but I know every single one came from love. Every "eat properly", every "sleep on time", every "call me when you reach". I roll my eyes sometimes. Inside, I am always grateful that someone cares that much.</p>
+      <p>Thank you for being the person whose phone number I never needed to save, because my fingers just know it. Thank you for being the first call on my best days and the only call on my worst.</p>
+    </section>
+
+    <figure class="pol r2"><img src="4.jpg" alt="Family on a balcony in Madikeri" loading="lazy"><figcaption>us, as a team. a family that hugs like it means it.</figcaption></figure>
+
+    <section class="ch">
+      <h2>You taught me without teaching</h2>
+      <p>You never gave me a long lecture about how to live. You just lived, and I watched. I watched you be patient when it was hard. I watched you be kind when it would have been easier not to be. I watched you work, worry, laugh, forgive, and start again the next morning like it was nothing.</p>
+      <p>If I turn out to be even slightly a good person, it is because I grew up next to you. If I ever help someone without being asked, that is you in me. If I ever stay calm when things fall apart, that is also you. Everything good in me has your handwriting on it.</p>
+      <p>And the stubborn part? Okay, I will admit, that is probably from you as well. But even that I would not change, because it has helped me not give up.</p>
+    </section>
+
+    <figure class="pol r3"><img src="2.jpg" alt="River rafting adventure" loading="lazy"><figcaption>my Mummy, in a helmet, in a river, absolutely fearless.</figcaption></figure>
+
+    <section class="ch">
+      <h2>My brave, fun Mummy</h2>
+      <p>Can we talk about this picture? You, in a life jacket and a helmet, in the middle of a river, smiling like it is the best day of your life. Most people would have been scared. You were laughing. That is you. You hold on tight, you trust, and you enjoy the ride, rapids and all.</p>
+      <p>I love that you are not only the Mummy who takes care of everyone. You are also a person who loves adventure, who wants to see new places, who gets excited like a kid. I never want you to forget that. You are allowed to have fun. You are allowed to put yourself first. You have earned a thousand such days.</p>
+      <p>When I am old, and someone asks me about courage, I will tell them about you, not because you are never afraid, but because you do the things that matter anyway.</p>
+    </section>
+
+    <figure class="pol r1"><img src="3.jpg" alt="Snowy mountains together" loading="lazy"><figcaption>snow, boots, and your arm around me. that is warm enough for anywhere.</figcaption></figure>
+
+    <section class="ch">
+      <h2>Where you are, it is warm</h2>
+      <p>I remember standing in the cold with you, snow everywhere, hands freezing, and I was not cold at all. That is the thing about you. Wherever you are, the temperature changes. A room feels softer. A bad day feels smaller. A scary decision feels doable.</p>
+      <p>You have this way of hugging that fixes things. I do not know how it works. Scientists should study it. I have walked into your hug with a hundred worries and walked out with none. Please never stop. Even when I am grown, even when I am far away, even when I say I am too old for it. I am never too old for it.</p>
+    </section>
+
+    <section class="ch">
+      <h2>I am sorry, and I am proud of you</h2>
+      <p>I am sorry for the times I was careless with your feelings. For the days I was moody and you took it quietly. For the times I forgot to call, or called only to ask for something. For every "I am busy, Mummy" that I said when I was not that busy. You never kept a score. I did, in my own heart, and I promise to do better.</p>
+      <p>And I want you to know I am proud of you. Not just as my mother, but as a woman who has carried so much with such grace. You have been a daughter, a wife, a mother, a friend, a guide, and somehow you made it all look easy. It was not easy. I know that. I see you now.</p>
+    </section>
+
+    <figure class="pol r2"><img src="5.jpg" alt="Mummy in a maroon saree" loading="lazy"><figcaption>elegance, in maroon and gold. grace is your default setting.</figcaption></figure>
+
+    <section class="ch">
+      <h2>What I wish for you</h2>
+      <p>I wish you mornings with no rush. Chai that stays hot until the last sip. A phone that rings with only good news. A body that feels strong and a heart that feels light.</p>
+      <p>I wish you the same care you give everyone else, returned to you tenfold. I wish you trips to all the places on your list, and a few you have not thought of yet. I wish you laughter that makes your eyes crinkle, and peace that lasts longer than the worries.</p>
+      <p>I wish for you to look in the mirror and see what I see: a strong, beautiful, endlessly loving person who deserves every good thing this world has to offer. And if the world is slow to deliver, I will help it along. That is my promise.</p>
+    </section>
+
+    <figure class="pol r3"><img src="6.jpg" alt="Mummy in a pink saree with sunglasses" loading="lazy"><figcaption>and yes, still looking like a star. sunglasses on, world at your feet.</figcaption></figure>
+
+    <section class="ch">
+      <h2>My promise</h2>
+      <p>One day it will be my turn to take care of you the way you took care of me. I am getting ready for that. I will call more. I will visit more. I will listen to the same story twice and pretend it is new, because to you it matters, and because you did that for me a thousand times. I will sit with you in the quiet. I will make you chai (you will complain about the sugar, I know).</p>
+      <p>Whatever I become, wherever life takes me, I will always be your Rishu first. Your kid who ran to you. Your kid who still needs to hear that everything will be fine. Your kid who knows, deep down, that it is, as long as you are there.</p>
+    </section>
+
+    <section class="ch finale">
+      <h2>So, Mummy...</h2>
+      <p>Happy Birthday to the strongest, softest, funniest, kindest person I know. Thank you for every single year of loving me. Thank you for being exactly who you are.</p>
+      <p>I do not say it enough, so let me say it here, in the biggest letters I can find:</p>
+      <p class="big-love">I love you, Mummy.<br>More than all the words in this card.</p>
+      <p class="sign hand">Forever your Rishu 💖</p>
+      <button id="boom" class="boom">Tap for a surprise, Mummy 🎉</button>
+    </section>
+  </article>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
